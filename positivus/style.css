@@ -1,0 +1,430 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:white;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+header{
+    padding:30px 0;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+nav h2{
+    font-size: 35px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:black;
+    font-size:18px;
+}
+
+.quote-btn{
+    padding:15px 30px;
+    border:1px solid black;
+    background:white;
+    border-radius:10px;
+    cursor:pointer;
+}
+.quote-btn:hover {
+    background-color: #191A23;
+    /* font-size: 30px; */
+    color: aliceblue;
+    transition: 1s;
+}
+
+.hero{
+    padding:70px 0;
+}
+
+.hero-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h1{
+    font-size:60px;
+    line-height:1.2;
+    margin-bottom:30px;
+}
+
+.hero-text p{
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.hero-text button{
+    background:black;
+    color:white;
+    border:none;
+    padding:18px 35px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:17px;
+}
+
+.hero-image{
+    flex:1;
+}
+
+.hero-image img{
+    width:100%;
+}
+.companies{
+    padding:50px 0;
+}
+.company-logos{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+.company-logos img{
+    max-width:120px;
+}
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav ul{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-content{
+        flex-direction:column;
+    }
+
+    .hero-text h1{
+        font-size:40px;
+    }
+
+    .company-logos{
+        justify-content:center;
+    }
+}
+.services{
+    padding:80px 0;
+}
+
+.section-title{
+    display:flex;
+    align-items:center;
+    gap:30px;
+    margin-bottom:50px;
+    flex-wrap:wrap;
+}
+
+.section-title h2{
+    background:#B9FF66;
+    padding:10px 20px;
+    border-radius:8px;
+}
+
+.section-title p{
+    max-width:600px;
+    line-height:1.7;
+}
+
+.service-boxes{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+}
+
+.box{
+    background:#F3F3F3;
+    border-radius:35px;
+    padding:40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border:1px solid black;
+    box-shadow:0 5px black;
+}
+
+.green{
+    background:#B9FF66;
+}
+
+.dark{
+    background:#191A23;
+    color:white;
+}
+
+.left{
+    max-width:250px;
+}
+
+.left h3{
+    margin-bottom:40px;
+    font-size:30px;
+}
+
+.left a{
+    text-decoration:none;
+    color:inherit;
+}
+
+.right img{
+    width:180px;
+}
+.process{
+    padding:80px 0;
+}
+
+.process-box{
+    background:#F3F3F3;
+    padding:35px;
+    border-radius:30px;
+    margin-bottom:30px;
+    border:1px solid black;
+    box-shadow:0 5px black;
+}
+
+.process-box.active{
+    background:#B9FF66;
+}
+
+.top{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.top h1{
+    font-size:50px;
+}
+
+.top h3{
+    font-size:28px;
+}
+
+.process-box p{
+    margin-top:25px;
+    line-height:1.8;
+}
+@media(max-width:768px){
+
+    .service-boxes{
+        grid-template-columns:1fr;
+    }
+
+    .box{
+        flex-direction:column;
+        text-align:center;
+        gap:30px;
+    }
+
+    .top{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .top h1{
+        font-size:40px;
+    }
+
+    .top h3{
+        font-size:24px;
+    }
+
+}
+
+.contact{
+    padding:80px 0;
+}
+
+.contact-box{
+    background:#F3F3F3;
+    border-radius:40px;
+    padding:60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+}
+
+.contact-form{
+    flex:1;
+}
+
+.contact-form form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:18px;
+    border:1px solid black;
+    border-radius:12px;
+    outline:none;
+    font-size:16px;
+}
+
+.contact-form textarea{
+    height:170px;
+    resize:none;
+}
+
+.contact-form button{
+    background:#191A23;
+    color:white;
+    padding:18px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.contact-image{
+    flex:1;
+}
+
+.contact-image img{
+    width:100%;
+}
+footer{
+    background:#191A23;
+    color:white;
+    margin-top:100px;
+    border-radius:40px 40px 0 0;
+    padding:60px 0;
+}
+
+.footer-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.footer-top ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+.footer-top ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+.footer-middle{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:50px 0;
+    gap:40px;
+}
+
+.footer-info h3{
+    background:#B9FF66;
+    color:black;
+    display:inline-block;
+    padding:8px 15px;
+    border-radius:8px;
+    margin-bottom:20px;
+}
+
+.footer-info p{
+    margin-bottom:15px;
+}
+
+.subscribe{
+    background:#292A32;
+    padding:40px;
+    border-radius:20px;
+    display:flex;
+    gap:20px;
+}
+
+.subscribe input{
+    padding:18px;
+    border:1px solid white;
+    background:transparent;
+    color:white;
+    border-radius:12px;
+    width:250px;
+}
+
+.subscribe button{
+    background:#B9FF66;
+    border:none;
+    padding:18px 30px;
+    border-radius:12px;
+    cursor:pointer;
+}
+
+hr{
+    border:1px solid gray;
+}
+
+.footer-bottom{
+    margin-top:30px;
+}
+@media(max-width:768px){
+
+    .contact-box{
+        flex-direction:column;
+        padding:30px;
+    }
+
+    .footer-top{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .footer-top ul{
+        flex-direction:column;
+    }
+
+    .footer-middle{
+        flex-direction:column;
+    }
+
+    .subscribe{
+        flex-direction:column;
+        width:100%;
+    }
+
+    .subscribe input{
+        width:100%;
+    }
+
+}
